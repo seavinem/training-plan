@@ -1,0 +1,154 @@
+{
+  "date": "2026-11-22",
+  "day": "C",
+  "cycle": 1,
+  "exercises": [
+    {
+      "id": "hammer2",
+      "sets": [
+        {
+          "weightKg": 25,
+          "reps": 8,
+          "ramp": true
+        },
+        {
+          "weightKg": 30,
+          "reps": 8,
+          "ramp": true
+        },
+        {
+          "weightKg": 30,
+          "reps": 10
+        },
+        {
+          "weightKg": 30,
+          "reps": 10
+        },
+        {
+          "weightKg": 30,
+          "reps": 10
+        }
+      ]
+    },
+    {
+      "id": "hammer1",
+      "sets": [
+        {
+          "weightKg": 50,
+          "reps": 10
+        },
+        {
+          "weightKg": 50,
+          "reps": 10
+        },
+        {
+          "weightKg": 50,
+          "reps": 10
+        }
+      ]
+    },
+    {
+      "id": "pecDeck",
+      "sets": [
+        {
+          "weightKg": 50,
+          "reps": 12
+        },
+        {
+          "weightKg": 50,
+          "reps": 12
+        },
+        {
+          "weightKg": 50,
+          "reps": 12
+        }
+      ]
+    },
+    {
+      "id": "pulldownV",
+      "sets": [
+        {
+          "weightKg": 55,
+          "reps": 10
+        },
+        {
+          "weightKg": 55,
+          "reps": 10
+        },
+        {
+          "weightKg": 55,
+          "reps": 10
+        },
+        {
+          "weightKg": 55,
+          "reps": 10
+        }
+      ]
+    },
+    {
+      "id": "legCurl",
+      "sets": [
+        {
+          "weightKg": 40,
+          "reps": 10
+        },
+        {
+          "weightKg": 40,
+          "reps": 10
+        },
+        {
+          "weightKg": 40,
+          "reps": 10
+        },
+        {
+          "weightKg": 40,
+          "reps": 12
+        }
+      ]
+    },
+    {
+      "id": "pushdownC",
+      "sets": [
+        {
+          "weightKg": 50,
+          "reps": 15
+        },
+        {
+          "weightKg": 50,
+          "reps": 15
+        },
+        {
+          "weightKg": 60,
+          "reps": 12
+        }
+      ]
+    },
+    {
+      "id": "lateralsC",
+      "sets": [
+        {
+          "weightKg": 7,
+          "reps": 20
+        },
+        {
+          "weightKg": 7,
+          "reps": 15
+        },
+        {
+          "weightKg": 7,
+          "reps": 15
+        },
+        {
+          "weightKg": 7,
+          "reps": 15
+        },
+        {
+          "weightKg": 7,
+          "reps": 15
+        }
+      ]
+    }
+  ],
+  "completedAt": "2026-12-08T09:36:41.059Z",
+  "durationSec": 1356088
+}
